@@ -1,0 +1,15 @@
+version: 2
+
+sources:
+  - name: landing
+    database: SKOON_OMS
+    schema: L1_LANDING
+
+    tables:
+      - name: customers
+      - name: employees
+      - name: stores
+      - name: suppliers
+      - name: products
+      - name: orderitems
+      - name: orders
